@@ -1,1 +1,1 @@
-Welcome to the ibraraziz wiki!
+Welcome to the ibraraziz page
